@@ -54,7 +54,8 @@ def calibrate_lsr(system, splits):
         scores[name] = {"correct": sum(r["em"] for r in rows),
                         "F1": 100 * sum(r["f1"] for r in rows) / len(rows),
                         "hits": sum(r["hit"] for r in rows)}
-    best = max(scores, key=lambda name: (scores[name]["correct"], scores[name]["F1"]))
+    best = max((name for name in scores if name != "lsr"),
+               key=lambda name: (scores[name]["correct"], scores[name]["F1"]))
     write_json(OUT / "lsr_selection.json", {"candidates": scores, "selected": best})
     print("LSR calibration:", scores, best)
 
@@ -107,9 +108,7 @@ def calibrate_router(system):
 
 
 def challenger():
-    scores = load(OUT / "lsr_selection.json")["candidates"]
-    return max((m for m in scores if m != "lsr"),
-               key=lambda m: (scores[m]["correct"], scores[m]["F1"]))
+    return load(OUT / "lsr_selection.json")["selected"]
 
 
 def repeat_lsr(system):

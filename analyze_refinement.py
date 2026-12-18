@@ -19,6 +19,9 @@ def verify_calibration(questions):
             "F1": 100 * sum(r["f1"] for r in rows[name]) / len(questions),
             "hits": sum(r["hit"] for r in rows[name]),
         }
+    assert saved["selected"] == max(
+        (m for m in metrics if m["method"] in VARIANTS and m["method"] != "lsr"),
+        key=lambda m: (m["correct"], m["F1"]))["method"]
     prob = torch.tensor(load(OUT / "cal_prob.json"))
     assert prob.shape == (len(questions), 3)
     torch.testing.assert_close(prob.sum(-1), torch.ones(len(questions)))
@@ -28,15 +31,13 @@ def verify_calibration(questions):
 
 
 def aggregate(rows, tags):
-    result = []
+    result = [{} for _ in rows[tags[0]]]
     scores = {}
     for key in ("em", "f1"):
         values = np.array([[r[key] for r in rows[tag]] for tag in tags])
         per_seed = values.mean(1) * 100
         scores[key] = {"per_seed": per_seed.tolist(), "mean": per_seed.mean(),
                        "sd": per_seed.std(ddof=1)}
-        if not result:
-            result = [{} for _ in values[0]]
         for record, mean in zip(result, values.mean(0), strict=True):
             record[key] = mean
     return result, scores

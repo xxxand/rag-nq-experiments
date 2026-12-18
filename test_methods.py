@@ -4,6 +4,7 @@ import unittest
 
 import torch
 
+from analyze_refinement import aggregate
 from evaluate import gated_routes, route_label
 from inference import contains_answer, fast_choice, quality
 from refine import BUDGET, OUT, select_routes
@@ -68,6 +69,14 @@ class MethodTests(unittest.TestCase):
         choice = select_routes(p, branches)["selected"]
         self.assertLessEqual(choice["searches"], BUDGET)
         self.assertEqual(choice["counts"], [1, 2, 0])
+
+    def test_seed_aggregation_keeps_questions_paired(self):
+        records = {"a": [{"em": 1, "f1": 1.0}, {"em": 0, "f1": 0.5}],
+                   "b": [{"em": 1, "f1": 1.0}, {"em": 1, "f1": 1.0}]}
+        means, scores = aggregate(records, ["a", "b"])
+        self.assertEqual(means, [{"em": 1, "f1": 1.0}, {"em": 0.5, "f1": 0.75}])
+        self.assertAlmostEqual(scores["em"]["mean"], 75)
+        self.assertAlmostEqual(scores["em"]["sd"], 50 / math.sqrt(2))
 
     def test_split_disjointness(self):
         rows = sum(load(RESULTS / "splits.json").values(), [])

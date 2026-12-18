@@ -1,0 +1,45 @@
+{
+  "rows_best_cols_chosen": [
+    [
+      26,
+      21,
+      14
+    ],
+    [
+      287,
+      435,
+      210
+    ],
+    [
+      15,
+      10,
+      6
+    ]
+  ],
+  "counts": [
+    328,
+    466,
+    230
+  ],
+  "versus_lsr_losses_ties_wins_by_route": [
+    [
+      87,
+      235,
+      6
+    ],
+    [
+      0,
+      466,
+      0
+    ],
+    [
+      8,
+      217,
+      5
+    ]
+  ],
+  "same_top1_two_passes": 655,
+  "upper_EM": 31.54296875,
+  "upper_F1": 40.3204830109127,
+  "different_predictions_from_batching": 13
+}

@@ -1,0 +1,6966 @@
+{
+  "batch_seconds": [
+    0.2230601419996674,
+    0.09717823099890666,
+    0.15908398699866666,
+    0.07646794600077556,
+    0.08884803699947952,
+    0.07339914800104452,
+    0.1075849240005482,
+    0.14592949600046268,
+    0.0805433429995901,
+    0.055206261000421364,
+    0.06696995200036326,
+    0.08133624299989606,
+    0.08414713999991363,
+    0.08435043999998015,
+    0.06597945300018182,
+    0.07544474700080173,
+    0.07365094800115912,
+    0.06534635299976799,
+    0.064026454998384,
+    0.13363690500045777,
+    0.0743770469998708,
+    0.06423355500010075,
+    0.07405984700017143,
+    0.15864398800113122,
+    0.161724884999785,
+    0.07478724700013117,
+    0.08579013900089194,
+    0.08113004299957538,
+    0.08255844099949172,
+    0.08344954099993629,
+    0.14854909499990754,
+    0.07292964800035406,
+    0.0644277539995528,
+    0.15161839299980784,
+    0.0919541349994688,
+    0.08387674000005063,
+    0.07551454699932947,
+    0.15318959100113716,
+    0.06419225500030734,
+    0.0896402369999123,
+    0.08158474199990451,
+    0.15316949199950614,
+    0.15109109399963927,
+    0.0744637480001984,
+    0.09167893499943602,
+    0.08188844200049061,
+    0.06737925299967173,
+    0.08194274199922802
+  ],
+  "records": [
+    {
+      "id": 6206,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2027,
+      "prediction": "June 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1789,
+      "prediction": "green",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5440,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.4,
+      "hit": false
+    },
+    {
+      "id": 7393,
+      "prediction": "the state",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3857,
+      "prediction": "Mexico",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7792,
+      "prediction": "New Zealand",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5750,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3406,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3060,
+      "prediction": "Michael Jackson",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4962,
+      "prediction": "the skin",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3727,
+      "prediction": "Los Angeles Dodgers",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1254,
+      "prediction": "the southwestern United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3917,
+      "prediction": "Washington, D.C.",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1094,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1795,
+      "prediction": "Bills",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1809,
+      "prediction": "John C. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5035,
+      "prediction": "June 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 3010,
+      "prediction": "tamil nadu",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7287,
+      "prediction": "Cristiano Ronaldo",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7381,
+      "prediction": "$500,000",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 961,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6071,
+      "prediction": "November 27, 1891",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8730,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8266,
+      "prediction": "Qatar",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4116,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7259,
+      "prediction": "John C. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5951,
+      "prediction": "Hawaii",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7963,
+      "prediction": "Chris Christie",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2513,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3812,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 968,
+      "prediction": "John",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6431,
+      "prediction": "Congress",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8221,
+      "prediction": "June",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6969,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6781,
+      "prediction": "a sexy sexy sexy s",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2945,
+      "prediction": "architect",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 5354,
+      "prediction": "Uttar Pradesh",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2142,
+      "prediction": "British",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.4,
+      "hit": false
+    },
+    {
+      "id": 93,
+      "prediction": "June 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4693,
+      "prediction": "June 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 5921,
+      "prediction": "a symphony",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4771,
+      "prediction": "spleen",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2473,
+      "prediction": "heliocentric",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6890,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7793,
+      "prediction": "the sand",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3659,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1929,
+      "prediction": "Conservative Party",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7745,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2136,
+      "prediction": "Nigeria",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 55,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2032,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2650,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6009,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1151,
+      "prediction": "Muhammad",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1513,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 781,
+      "prediction": "0",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5482,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7117,
+      "prediction": "New York Giants",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 710,
+      "prediction": "The Count of the Wolf",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6176,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7189,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3503,
+      "prediction": "King James II",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3321,
+      "prediction": "Cristiano Ronaldo",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5232,
+      "prediction": "Michael Jackson",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5004,
+      "prediction": "1904",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1437,
+      "prediction": "President Obama",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 1582,
+      "prediction": "2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7447,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4651,
+      "prediction": "Roger Federer",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 2416,
+      "prediction": "John \"John\" McCormack",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2761,
+      "prediction": "the digestive system",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8038,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1525,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7685,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2107,
+      "prediction": "a girl in a movie",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8629,
+      "prediction": "saturated fat",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3759,
+      "prediction": "Barry Bonds",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6173,
+      "prediction": "the sulphur",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2708,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 922,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1579,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2235,
+      "prediction": "United States of America",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": false
+    },
+    {
+      "id": 3834,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8233,
+      "prediction": "Brazil",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 1099,
+      "prediction": "Michael Jackson",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4046,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4295,
+      "prediction": "October 1, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4450,
+      "prediction": "China",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5253,
+      "prediction": "a sandstone",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3722,
+      "prediction": "2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2331,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2744,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 879,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6850,
+      "prediction": "the X Factor",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4652,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2444,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 75,
+      "prediction": "the sabbath",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 306,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7014,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1526,
+      "prediction": "The Girl Who Killed a Writer",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7831,
+      "prediction": "the mennonites",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7029,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 297,
+      "prediction": "judicial level",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1440,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3423,
+      "prediction": "1912",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6594,
+      "prediction": "September 11, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 305,
+      "prediction": "the ear",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5923,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4383,
+      "prediction": "13",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7577,
+      "prediction": "New Orleans Saints",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 8020,
+      "prediction": "June 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5343,
+      "prediction": "The Dark Side of the Moon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 732,
+      "prediction": "front",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 484,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8101,
+      "prediction": "ten",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2338,
+      "prediction": "a sexy sexy sexy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6530,
+      "prediction": "1789",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2353,
+      "prediction": "the San Francisco Bay Area",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1633,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5329,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3911,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6897,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5348,
+      "prediction": "September 11, 1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3333,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1293,
+      "prediction": "Los Angeles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8079,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 42,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7467,
+      "prediction": "Philadelphia",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5580,
+      "prediction": "\"The Last of Us\"",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7613,
+      "prediction": "Rajasa",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3869,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5876,
+      "prediction": "2",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8613,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7806,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 820,
+      "prediction": "nitric oxide",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7094,
+      "prediction": "Instagram",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 1907,
+      "prediction": "Pope Paul VI",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5226,
+      "prediction": "6.2",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7686,
+      "prediction": "German Army",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.8,
+      "hit": false
+    },
+    {
+      "id": 4350,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5487,
+      "prediction": "John Carney",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 415,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1986,
+      "prediction": "fatty acid",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7779,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4807,
+      "prediction": "John McCain",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8301,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 894,
+      "prediction": "hazard control",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.4,
+      "hit": false
+    },
+    {
+      "id": 7052,
+      "prediction": "Los Angeles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2225,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5703,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 4604,
+      "prediction": "77",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2221,
+      "prediction": "September 1, 1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7712,
+      "prediction": "December 1, 1895",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1655,
+      "prediction": "Raja Raja",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1752,
+      "prediction": "June 1, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3924,
+      "prediction": "September 11, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2100,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5373,
+      "prediction": "Flag of Texas",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": false
+    },
+    {
+      "id": 3623,
+      "prediction": "Scotland",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2837,
+      "prediction": "Bill Russell",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 647,
+      "prediction": "sulphuric",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5850,
+      "prediction": "the Book of Genesis",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 7170,
+      "prediction": "Warner Bros.",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8597,
+      "prediction": "France",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2379,
+      "prediction": "New York Giants",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 6967,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7073,
+      "prediction": "June 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7439,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3110,
+      "prediction": "John C. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4449,
+      "prediction": "Michael Jackson",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5542,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8669,
+      "prediction": "ten",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6665,
+      "prediction": "John",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2357,
+      "prediction": "a week",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2240,
+      "prediction": "1789",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7100,
+      "prediction": "13",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4591,
+      "prediction": "Qatar",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2857,
+      "prediction": "a syringe",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3930,
+      "prediction": "a helium",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6386,
+      "prediction": "Michael Jackson",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4005,
+      "prediction": "the slugger",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5775,
+      "prediction": "December 1, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 7369,
+      "prediction": "three",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6103,
+      "prediction": "The Art of Art",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5774,
+      "prediction": "John F. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2367,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2438,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 1842,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7721,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7986,
+      "prediction": "John",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2285,
+      "prediction": "2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2019,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1575,
+      "prediction": "southeastern",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6297,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7414,
+      "prediction": "June 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2165,
+      "prediction": "September 1, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 5679,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5269,
+      "prediction": "Ronaldo",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6128,
+      "prediction": "fruit",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 8143,
+      "prediction": "2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5536,
+      "prediction": "Bill Russell",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2902,
+      "prediction": "Saiya",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4475,
+      "prediction": "Los Angeles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2804,
+      "prediction": "The Count of the Dead",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4367,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3765,
+      "prediction": "a snort",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1418,
+      "prediction": "0",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2570,
+      "prediction": "a snout",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6785,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8670,
+      "prediction": "Democratic Party",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3918,
+      "prediction": "Greece",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6839,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8130,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4594,
+      "prediction": "The Great Danes",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1698,
+      "prediction": "The Blacklist",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4249,
+      "prediction": "John McCain",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1131,
+      "prediction": "June",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5781,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 510,
+      "prediction": "BBC",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6974,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6027,
+      "prediction": "365 days",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 3863,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5009,
+      "prediction": "a syphilis",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7469,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 3361,
+      "prediction": "the sailor",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1670,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5656,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3382,
+      "prediction": "a patent office",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.8,
+      "hit": false
+    },
+    {
+      "id": 1240,
+      "prediction": "June 1, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3430,
+      "prediction": "the sand",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2569,
+      "prediction": "2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 3612,
+      "prediction": "the king",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6679,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 1562,
+      "prediction": "Christianity",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 7308,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5738,
+      "prediction": "September 11, 1861",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4690,
+      "prediction": "October 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 258,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1984,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5576,
+      "prediction": "September 28, 1889",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1210,
+      "prediction": "Cristiano Ronaldo",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7040,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7584,
+      "prediction": "George Washington",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6261,
+      "prediction": "69",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5152,
+      "prediction": "France",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4294,
+      "prediction": "Washington, D.C.",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1396,
+      "prediction": "September 1, 1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3935,
+      "prediction": "1895",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4780,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8010,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5909,
+      "prediction": "November 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 1864,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4731,
+      "prediction": "March 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4738,
+      "prediction": "a sailor",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5370,
+      "prediction": "London",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2175,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 3887,
+      "prediction": "India",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8636,
+      "prediction": "1893",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6711,
+      "prediction": "Flag of the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.2857142857142857,
+      "hit": false
+    },
+    {
+      "id": 5154,
+      "prediction": "Biodiversity",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5636,
+      "prediction": "Raja Raja",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5941,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2520,
+      "prediction": "The Man Who Shot the Man",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4781,
+      "prediction": "the lungs",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6319,
+      "prediction": "cytoplasm",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 897,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5519,
+      "prediction": "a gdp",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2713,
+      "prediction": "Hermione",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3017,
+      "prediction": "John",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 136,
+      "prediction": "The X-Files",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3890,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2455,
+      "prediction": "vestibular canals",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4611,
+      "prediction": "Emperor Shinzo Abe",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5805,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8753,
+      "prediction": "September 11, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4360,
+      "prediction": "United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4175,
+      "prediction": "John C. Brooks",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4155,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 8134,
+      "prediction": "1889",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7280,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2451,
+      "prediction": "Vancouver, British Columbia",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 6056,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8437,
+      "prediction": "the Greeks",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3219,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1331,
+      "prediction": "The Countdown",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2609,
+      "prediction": "ten",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5022,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 6527,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7402,
+      "prediction": "June 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4223,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7983,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7913,
+      "prediction": "Los Angeles Clippers",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7663,
+      "prediction": "Belgrade",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4254,
+      "prediction": "dca",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3880,
+      "prediction": "290",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6987,
+      "prediction": "John F. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5845,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8513,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 318,
+      "prediction": "Mark Zuckerberg",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7401,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7860,
+      "prediction": "1830",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4096,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 3288,
+      "prediction": "Kimie",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4170,
+      "prediction": "st. john s. c.",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6534,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1630,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1181,
+      "prediction": "John F. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7076,
+      "prediction": "a judge",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2995,
+      "prediction": "sand",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4569,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6555,
+      "prediction": "Roger Federer",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3057,
+      "prediction": "a saturn",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3226,
+      "prediction": "Los Angeles Clippers",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 792,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1054,
+      "prediction": "extinction",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 973,
+      "prediction": "June 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 5005,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8648,
+      "prediction": "a sandbox",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7650,
+      "prediction": "Pakistan",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7371,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4504,
+      "prediction": "September 11, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3689,
+      "prediction": "Los Angeles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4130,
+      "prediction": "0",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8404,
+      "prediction": "The New York Times",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7254,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7898,
+      "prediction": "John Paul",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4532,
+      "prediction": "John Paul McCartney",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2969,
+      "prediction": "June 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": false
+    },
+    {
+      "id": 1594,
+      "prediction": "Internet",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4602,
+      "prediction": "a sandstone",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4671,
+      "prediction": "0",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 419,
+      "prediction": "Android",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3281,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 370,
+      "prediction": "Jennifer Lopez",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7471,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3303,
+      "prediction": "2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7974,
+      "prediction": "The New York Giants",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5959,
+      "prediction": "$1.1 billion",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7437,
+      "prediction": "September 28, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 1097,
+      "prediction": "John",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3530,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 880,
+      "prediction": "John C. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7531,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4396,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8674,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3855,
+      "prediction": "a molecule",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5509,
+      "prediction": "a patent office",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.2857142857142857,
+      "hit": false
+    },
+    {
+      "id": 5359,
+      "prediction": "Judith",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4894,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4054,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2304,
+      "prediction": "James McKinley",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6270,
+      "prediction": "Raja Raja",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 398,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6641,
+      "prediction": "a sailor",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4778,
+      "prediction": "Bills",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7108,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7582,
+      "prediction": "Vancouver, British Columbia",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3745,
+      "prediction": "September 11, 1899",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4140,
+      "prediction": "a snout",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3221,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 737,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 189,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7045,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 2527,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4085,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3824,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4216,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4081,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.4,
+      "hit": false
+    },
+    {
+      "id": 1305,
+      "prediction": "over 2,000",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 6472,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 1555,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2561,
+      "prediction": "June 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6776,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4732,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2682,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1308,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7988,
+      "prediction": "The Count",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3425,
+      "prediction": "June 1, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5041,
+      "prediction": "aristocrat",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3146,
+      "prediction": "Los Angeles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2377,
+      "prediction": "a sexy sexy sexy s",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7340,
+      "prediction": "68",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 793,
+      "prediction": "South Korea",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1154,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 2030,
+      "prediction": "2018",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 3683,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2191,
+      "prediction": "a zebra",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1003,
+      "prediction": "October 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3821,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1980,
+      "prediction": "a sexy sexy sexy s",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2614,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 869,
+      "prediction": "no",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6454,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4218,
+      "prediction": "Asia",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7368,
+      "prediction": "four",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6231,
+      "prediction": "the sand",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1071,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7212,
+      "prediction": "Michael Jackson",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2829,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6014,
+      "prediction": "September 13, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8734,
+      "prediction": "Mount Everest",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5884,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 8294,
+      "prediction": "a sailor",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6646,
+      "prediction": "1,029,039",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4969,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2786,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1671,
+      "prediction": "a promise",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3804,
+      "prediction": "four",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8056,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3404,
+      "prediction": "Declaration of Independence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3601,
+      "prediction": "John Lennox",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7562,
+      "prediction": "Yuri",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 490,
+      "prediction": "Oklahoma City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7894,
+      "prediction": "The Evangelical Church",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 597,
+      "prediction": "the brain",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7213,
+      "prediction": "David A. McKinley",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2436,
+      "prediction": "a sandbar",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3326,
+      "prediction": "land",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5611,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2006,
+      "prediction": "United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3956,
+      "prediction": "June 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7550,
+      "prediction": "\"The Family Guy\"",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5258,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2372,
+      "prediction": "Alabama",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4469,
+      "prediction": "June 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": false
+    },
+    {
+      "id": 5137,
+      "prediction": "The Last Crusade",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4079,
+      "prediction": "John the Great",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 248,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6827,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7569,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6638,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4686,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6282,
+      "prediction": "1889",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1726,
+      "prediction": "John F. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5334,
+      "prediction": "2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2168,
+      "prediction": "10",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": false
+    },
+    {
+      "id": 4724,
+      "prediction": "a slender flag",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6780,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5254,
+      "prediction": "San Francisco",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8573,
+      "prediction": "a monopoly",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8583,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 232,
+      "prediction": "New York Giants",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 337,
+      "prediction": "J. K. Saith",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4617,
+      "prediction": "House",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 2765,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 4957,
+      "prediction": "June 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5903,
+      "prediction": "India",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": false
+    },
+    {
+      "id": 5115,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5396,
+      "prediction": "June 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1402,
+      "prediction": "a police officer",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6784,
+      "prediction": "in the late 1950s",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4756,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4848,
+      "prediction": "Raja Raja",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1381,
+      "prediction": "New York",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5250,
+      "prediction": "33067",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 4117,
+      "prediction": "a syllable",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6819,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4370,
+      "prediction": "Los Angeles Clippers",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": false
+    },
+    {
+      "id": 5033,
+      "prediction": "Lake Superior",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6933,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7924,
+      "prediction": "a sailor",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1025,
+      "prediction": "Argentina",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 7532,
+      "prediction": "Philadelphia Eagles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7991,
+      "prediction": "Los Angeles Clippers",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5202,
+      "prediction": "Georgia",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": false
+    },
+    {
+      "id": 1608,
+      "prediction": "the southern part of the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.2222222222222222,
+      "hit": false
+    },
+    {
+      "id": 2052,
+      "prediction": "1889",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6536,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2326,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4250,
+      "prediction": "a sack",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2834,
+      "prediction": "Dr. John C.",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1847,
+      "prediction": "The New York City Golf Association",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5810,
+      "prediction": "\"The Last of Us\"",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2643,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1326,
+      "prediction": "China",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1348,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 7893,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8170,
+      "prediction": "Caesars Entertainment",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4244,
+      "prediction": "a sex",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1017,
+      "prediction": "John Adams",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 453,
+      "prediction": "a sexy sexy sexy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6744,
+      "prediction": "John F. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3544,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1057,
+      "prediction": "Sri Lanka",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6289,
+      "prediction": "Michael Vick",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1490,
+      "prediction": "to provide for the development of a new land development",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4815,
+      "prediction": "yellow and white",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5241,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7223,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1051,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2822,
+      "prediction": "The Final Four",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4238,
+      "prediction": "John Adams",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5571,
+      "prediction": "2",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3816,
+      "prediction": "Michael Vick",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3686,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6926,
+      "prediction": "John F. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5262,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2597,
+      "prediction": "synapsis",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1026,
+      "prediction": "Michael Jackson",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 604,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4709,
+      "prediction": "ten",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3354,
+      "prediction": "vb",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6300,
+      "prediction": "Vijayasi",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6773,
+      "prediction": "Atlantic City Resorts",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4306,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 8015,
+      "prediction": "10",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5888,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5873,
+      "prediction": "The Great",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7354,
+      "prediction": "September 13, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2533,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7249,
+      "prediction": "June 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 706,
+      "prediction": "Grand Prix",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5013,
+      "prediction": "Michael Jackson",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1063,
+      "prediction": "a rebirth",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4519,
+      "prediction": "13",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3828,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3022,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4688,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4538,
+      "prediction": "Michael Jackson",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8041,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7136,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6954,
+      "prediction": "10",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1939,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8400,
+      "prediction": "1895 to 1898",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": false
+    },
+    {
+      "id": 1646,
+      "prediction": "Denver Broncos",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8330,
+      "prediction": "corn",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1836,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4167,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2961,
+      "prediction": "the sacrament",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1426,
+      "prediction": "a molecule",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5224,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5736,
+      "prediction": "The Observer",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6429,
+      "prediction": "1939",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8100,
+      "prediction": "the symphonic symphonic symphonic",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8620,
+      "prediction": "the Soviet Union",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2457,
+      "prediction": "University of California, Berkeley",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 2378,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4441,
+      "prediction": "John F. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4505,
+      "prediction": "10",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 531,
+      "prediction": "a week",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7017,
+      "prediction": "Cristiano Ronaldo",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2846,
+      "prediction": "Alicia",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5470,
+      "prediction": "September 11, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2618,
+      "prediction": "a sulphuric acid",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5586,
+      "prediction": "Manchester United",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 719,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3646,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5843,
+      "prediction": "a sacramento",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1414,
+      "prediction": "Michael Jackson",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3703,
+      "prediction": "the southeastern part of the country",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8052,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7392,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1004,
+      "prediction": "a sandstone",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1639,
+      "prediction": "June 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 4023,
+      "prediction": "2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7610,
+      "prediction": "iram",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2339,
+      "prediction": "a chevrolet",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5012,
+      "prediction": "Sri Lankan",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1757,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3655,
+      "prediction": "a clotting factor",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5767,
+      "prediction": "a helium atom",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2132,
+      "prediction": "2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 6348,
+      "prediction": "September 11, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 8497,
+      "prediction": "Michael Jackson",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8592,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7183,
+      "prediction": "gas",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3170,
+      "prediction": "Canada",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4241,
+      "prediction": "the Indian Constitution",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8432,
+      "prediction": "ice cream",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 1524,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6026,
+      "prediction": "John C. McKinley",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 212,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7767,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2044,
+      "prediction": "John McCain",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2283,
+      "prediction": "John F. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5321,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2575,
+      "prediction": "London",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3260,
+      "prediction": "June 30, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8556,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4337,
+      "prediction": "13",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6692,
+      "prediction": "in the early 20th century",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4701,
+      "prediction": "London",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 629,
+      "prediction": "September 11, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7680,
+      "prediction": "1889",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6517,
+      "prediction": "the Korean War",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3047,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3038,
+      "prediction": "2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3685,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5562,
+      "prediction": "New York",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1256,
+      "prediction": "1932",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6898,
+      "prediction": "gps",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 265,
+      "prediction": "a sexy sexy sexy s",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4646,
+      "prediction": "David Cassidy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3136,
+      "prediction": "Manchester United",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2966,
+      "prediction": "John McKinley",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3000,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5285,
+      "prediction": "a sexy sexy sexy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6377,
+      "prediction": "BBC",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1933,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 550,
+      "prediction": "France",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7675,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 285,
+      "prediction": "Qatar",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7867,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6400,
+      "prediction": "3",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5554,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4977,
+      "prediction": "Los Angeles Clippers",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8696,
+      "prediction": "The Bakers",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7265,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1310,
+      "prediction": "France",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5565,
+      "prediction": "The Bakers",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6143,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4203,
+      "prediction": "June 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2976,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3327,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5222,
+      "prediction": "World Series",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5498,
+      "prediction": "John C. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7948,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 469,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6483,
+      "prediction": "June 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 7343,
+      "prediction": "John McCain",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 2249,
+      "prediction": "Rome",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3563,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6642,
+      "prediction": "The Last Jedi",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2888,
+      "prediction": "john w. scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5954,
+      "prediction": "the atoms",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7027,
+      "prediction": "Bills",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3662,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2879,
+      "prediction": "John C. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3636,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5650,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1365,
+      "prediction": "the intestine",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3490,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5879,
+      "prediction": "color",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4936,
+      "prediction": "Chris Christie",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8406,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2510,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2421,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5414,
+      "prediction": "New York Yankees",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2686,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 655,
+      "prediction": "Michael Vick",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7863,
+      "prediction": "June 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2631,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 2406,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4468,
+      "prediction": "Oklahoma",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1478,
+      "prediction": "three",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4935,
+      "prediction": "cytoplasmic stroma",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8350,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7588,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3477,
+      "prediction": "John C. Jackson",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5956,
+      "prediction": "September 13, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 676,
+      "prediction": "Punjab",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8310,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4253,
+      "prediction": "Spain",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6531,
+      "prediction": "collagen",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8737,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4075,
+      "prediction": "John Adams",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5669,
+      "prediction": "South Africa",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 4064,
+      "prediction": "a swath of the swath of the",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8339,
+      "prediction": "69",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2777,
+      "prediction": "John McCain",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.4,
+      "hit": false
+    },
+    {
+      "id": 3167,
+      "prediction": "the sailor",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6938,
+      "prediction": "a wolf",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6089,
+      "prediction": "four",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3276,
+      "prediction": "2,000 years",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.4,
+      "hit": false
+    },
+    {
+      "id": 3579,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3014,
+      "prediction": "a molecule",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8396,
+      "prediction": "ten",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1019,
+      "prediction": "Duke",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7128,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7672,
+      "prediction": "The Four Seasons",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5371,
+      "prediction": "September 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 7826,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8535,
+      "prediction": "a sandstone",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2924,
+      "prediction": "2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2343,
+      "prediction": "the uranium",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8112,
+      "prediction": "a cyclone",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5299,
+      "prediction": "the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6170,
+      "prediction": "the sacramento",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 299,
+      "prediction": "Romance is a form of a symphonic language",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2075,
+      "prediction": "the liver",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8427,
+      "prediction": "David A. McKinley",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4448,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8335,
+      "prediction": "Jacksonville, Florida",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4222,
+      "prediction": "1830",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2540,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2585,
+      "prediction": "John C. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 343,
+      "prediction": "September 13, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1634,
+      "prediction": "Virginia",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6480,
+      "prediction": "a sailor",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 358,
+      "prediction": "ten",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1651,
+      "prediction": "the Prime Minister of India",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7602,
+      "prediction": "a wing",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 302,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3749,
+      "prediction": "Sri Lanka",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8577,
+      "prediction": "The Man of the World",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5865,
+      "prediction": "Wimbledon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 516,
+      "prediction": "the heart",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8590,
+      "prediction": "five",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1493,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5175,
+      "prediction": "arc",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3920,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5696,
+      "prediction": "The Last Day of the Dead",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8139,
+      "prediction": "Matt Ryan",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5608,
+      "prediction": "Michael Vick",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7228,
+      "prediction": "John F. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7589,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5265,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8569,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4472,
+      "prediction": "71",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7511,
+      "prediction": "10",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 363,
+      "prediction": "India",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.4,
+      "hit": false
+    },
+    {
+      "id": 1092,
+      "prediction": "September 13, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 8008,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6198,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6022,
+      "prediction": "the Allied invasion of the Soviet Union",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4766,
+      "prediction": "Czech Language",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": false
+    },
+    {
+      "id": 6320,
+      "prediction": "inflammatory bowel disease",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 849,
+      "prediction": "ten",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7497,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5382,
+      "prediction": "Los Angeles Clippers",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6004,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1975,
+      "prediction": "1898",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2824,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 553,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6459,
+      "prediction": "a stanza",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8391,
+      "prediction": "John Paul II",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 133,
+      "prediction": "a few days",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 6122,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2077,
+      "prediction": "the sand",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3058,
+      "prediction": "Cleveland Browns",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3169,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5207,
+      "prediction": "John C. McKinley",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 356,
+      "prediction": "black",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3851,
+      "prediction": "",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3198,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 166,
+      "prediction": "spleen",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4539,
+      "prediction": "John F. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7331,
+      "prediction": "the  Global Compact",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6442,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6927,
+      "prediction": "New England Patriots",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4457,
+      "prediction": "four",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7289,
+      "prediction": "Germany",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 554,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2954,
+      "prediction": "John C. Kennedy",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4288,
+      "prediction": "southeastern",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8111,
+      "prediction": "World War II",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5474,
+      "prediction": "2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8421,
+      "prediction": "18",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1534,
+      "prediction": "France",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3412,
+      "prediction": "John",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4674,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1970,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2890,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5036,
+      "prediction": "Rajendra Prasad",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 12,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7020,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2386,
+      "prediction": "a drug",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1176,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5886,
+      "prediction": "to protect the hat",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1981,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4710,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4221,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5176,
+      "prediction": "ten",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 134,
+      "prediction": "the White House",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4391,
+      "prediction": "New York City",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8049,
+      "prediction": "David A. McKinley",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4094,
+      "prediction": "ice",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    }
+  ]
+}

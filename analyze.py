@@ -12,11 +12,11 @@ PAIRS = [("rag", "closed"), ("rag", "frozen"), ("frozen", "bm25"), ("lsr", "ense
          ("lsr", "rag"), ("two", "lsr"), ("adaptive", "lsr"), ("adaptive", "two")]
 
 
-def summarize(split, questions):
+def summarize(split, questions, methods=METHODS, directory=RESULTS):
     rows, output = {}, []
     size = len(questions)
-    for method in METHODS:
-        run = load(RESULTS / f"{split}_{method}.json")
+    for method in methods:
+        run = load(directory / f"{split}_{method}.json")
         records = rows[method] = run["records"]
         assert len(run["batch_seconds"]) * EVAL_BATCH == size
         for q, r in zip(questions, records, strict=True):
@@ -39,11 +39,11 @@ def summarize(split, questions):
     return rows, output
 
 
-def statistics(rows):
+def statistics(rows, comparisons=PAIRS):
     n = len(rows["rag"])
     indices = np.random.default_rng(SEED).integers(n, size=(10000, n), dtype=np.int32)
     pairs = {}
-    for a, b in PAIRS:
+    for a, b in comparisons:
         diff = {}
         for metric in ["em", "f1"]:
             delta = np.array([x[metric] - y[metric] for x, y in zip(rows[a], rows[b], strict=True)])

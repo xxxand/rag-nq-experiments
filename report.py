@@ -1,4 +1,4 @@
-"""Typeset the three-page Chinese experimental section with Chromium."""
+"""Typeset the Chinese experimental section with Chromium."""
 from pathlib import Path
 
 import mistune
@@ -25,6 +25,7 @@ code { font: 9.2pt "DejaVu Sans Mono"; }
 a { color: #006963; text-decoration: none; }
 table { border-collapse: collapse; width: 100%; font-size: 9.55pt; margin: 3mm 0 2mm; }
 td, th { padding: 1.17mm 1.8mm; text-align: right; font-variant-numeric: tabular-nums; }
+section:last-child :is(td, th) { padding-block: .72mm; }
 td:first-child, th:first-child { text-align: left; }
 th { color: white; background: #174464; }
 tr:nth-child(even) td { background: #f0f5f7; }
@@ -41,15 +42,16 @@ def render():
     md = mistune.create_markdown(plugins=["table"])
     raw = SOURCE.read_text(encoding="utf-8")
     first, rest = raw.split("## 5.3 ")
-    second, third = rest.split("## 5.4 ")
-    pages = [first, "## 5.3 " + second, "## 5.4 " + third]
+    second, rest = rest.split("## 5.4 ")
+    third, fourth = rest.split("## 5.6 ")
+    pages = [first, "## 5.3 " + second, "## 5.4 " + third, "## 5.6 " + fourth]
     html = f'<html lang="zh-CN"><meta charset="utf-8"><base href="{ROOT.as_uri()}/">'
     html += f"<title>检索增强问答：实验复现与对比分析</title><style>{CSS}</style>"
     for i, part in enumerate(pages, 1):
         html += f"""<section>
             <header><span>机器学习课程设计　 /　检索增强问答</span><span>Natural Questions　·　NQ-DPR</span></header>
             <main>{md(part)}</main>
-            <footer><span>实验复现与对比分析</span><span>{i}　/　3</span></footer>
+            <footer><span>实验复现与对比分析</span><span>{i}　/　{len(pages)}</span></footer>
             </section>"""
     with sync_playwright() as p:
         browser = p.chromium.launch()

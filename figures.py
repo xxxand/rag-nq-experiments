@@ -29,10 +29,25 @@ def paired():
     labels = {"rag-closed": "V1 − 闭卷", "frozen-bm25": "原始 DPR − BM25",
               "rag-frozen": "V1 − 原始 DPR", "lsr-ensemble": "V2 − 原始 DPR 集成",
               "two-lsr": "固定两步 − V2", "adaptive-lsr": "V3 − V2"}
-    fig, ax = plt.subplots(figsize=(8.8, 2.35))
-    ax.set_xlim(-13, 43)
-    ax.set_ylim(-0.6, 5.6)
-    ax.set_xticks([-10, 0, 10, 20, 30])
+    intervals(pairs, labels, "paired.png", (-13, 43), [-10, 0, 10, 20, 30])
+
+
+def confirmation():
+    pairs = json.loads((DATA / "round2" / "paired.json").read_bytes())
+    variant = next(k.split("_mean-")[0] for k in pairs if k.endswith("-lsr_mean"))
+    labels = {"rag-frozen": "V1 − 原始 DPR（序列）",
+              f"{variant}_mean-lsr_mean": "改进 LSR − 原 LSR",
+              f"{variant}_mean-ensemble": "改进 LSR − 原始 DPR（集成）",
+              "gated-adaptive": "加门槛 − 原路由",
+              "gated-lsr": "加门槛 − 固定单步"}
+    intervals(pairs, labels, "confirmation.png", (-6, 14), [-5, 0, 5, 10])
+
+
+def intervals(pairs, labels, path, limits, ticks):
+    fig, ax = plt.subplots(figsize=(8.8, len(labels) * 2.35 / 6))
+    ax.set_xlim(*limits)
+    ax.set_ylim(-0.6, len(labels) - 0.4)
+    ax.set_xticks(ticks)
     ax.grid(axis="x", color=grey, zorder=0, lw=0.7)
     ax.axvline(0, lw=1, color="#60798d")
     for y, key in enumerate(reversed(labels)):
@@ -41,9 +56,9 @@ def paired():
         color = teal if low > 0 else rust if high < 0 else navy
         ax.plot([low, high], [y, y], color=color, lw=2.6, solid_capstyle="round")
         ax.scatter(em["delta"], y, color=color, s=42, zorder=3, edgecolor="white", lw=0.65)
-        ax.text(42.8, y, f"{em['delta']:+.2f}", color=color, fontweight="bold", ha="right", va="center")
-    ax.set_yticks(range(6), labels=list(reversed(labels.values())))
-    export(fig, "paired.png")
+        ax.text(limits[1] - 0.2, y, f"{em['delta']:+.2f}", color=color, fontweight="bold", ha="right", va="center")
+    ax.set_yticks(range(len(labels)), labels=list(reversed(labels.values())))
+    export(fig, path)
 
 
 def routing():
@@ -96,3 +111,5 @@ if __name__ == "__main__":
     paired()
     routing()
     overview()
+    if (DATA / "round2" / "paired.json").is_file():
+        confirmation()

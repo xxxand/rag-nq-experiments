@@ -2,21 +2,43 @@
 
 在 RTX 4060 Laptop 8 GB 上，比较 RAG-Sequence、REPLUG-LSR 和 Adaptive-RAG 的核心机制。三组都实际更新参数。完整脚本和逐题结果保存在本仓库，预训练模型、语料与训练后的权重放在本机。
 
-**[三页实验报告（PDF）](实验复现与对比分析.pdf) · [可编辑正文](实验复现与对比分析.md) · [结果表](results/summary.csv) · [配对区间](results/paired.json)**
+**[四页实验报告（PDF）](实验复现与对比分析.pdf) · [可编辑正文](实验复现与对比分析.md) · [首轮结果](results/summary.csv) · [第二轮结果](results/round2/summary.csv)**
 
 V1 在 1,024 道留出题中答对 313 题，EM 30.57%，比闭卷多答对 288 题。第二轮检索纠正 25 题，同时改错 23 题。V3 比固定单步少检索 9.57%，分批执行后每题耗时增加了 58.4%。
 
 ![八组实验的 EM、F1 与批均摊耗时](figures/overview.png)
 
-## 运行
+## 第二轮：检索监督与路由门槛
 
-本次环境为 WSL2、Python 3.14.4、PyTorch 2.14.1+cu130、Transformers 5.20.1，GPU 支持 BF16。以下命令在仓库根目录执行。`TORCH_DISABLE_NATIVE_JIT=1` 让本机在缺少 Python 开发头文件时也能用 CUDA 执行解码。
+用新划出的 768 道题选参，另外 2,048 道题独立复核。题号与首轮各组互斥，索引仍为首轮的题目相关候选池。两项改动分别测量：调整路由门槛时沿用原版 LSR。见[复核方案](results/round2/protocol.md)、[检索器选择](results/round2/lsr_selection.json)、[路由阈值网格](results/round2/router_selection.json)、[分种子结果](results/round2/seeds.json)和[配对区间](results/round2/paired.json)。
+
+- **路由门槛**：闭卷 0.70、两步 0.95，其余走单步。与原路由相比，EM 从 19.92% 提高到 27.05%，多答对 146 题，批均摊耗时从 24.24 降至 16.83 ms/题。固定单步仍以 15.55 ms/题取得 28.86% EM。
+- **LSR 教师分布**：把整句概率换成逐词概率的几何均值，三个种子分别多答对 7、9、15 题。平均 EM 从 28.78% 提高到 29.28%，差值的配对 95% 区间为 [−0.18, 1.20] 个百分点。当前样本仍不足以确认稳定收益。
+
+![第二轮同题 EM 差（百分点）和 95% 配对区间](figures/confirmation.png)
+
+在首轮 `evaluate.py` 完成并保存权重后，依次运行：
+
+```bash
+python refine.py lsr
+python refine.py router
+python refine.py repeat
+python refine.py confirm
+python analyze_refinement.py
+```
+
+- `lsr` 固定 V1 生成器，在同一训练集比较教师分布的温度、答案长度归一化和初始 DPR 先验。`router` 用原三路预测和分类概率离线选取门槛。两阶段只用校准题评分。
+- `repeat` 分别用种子 43、44 训练原版和选出的 LSR 变体。种子 42 的原版来自首轮，变体来自 `lsr` 阶段。`confirm` 只读选定参数，在复核集实际推理。每种方法先用第一批校准题预热，再做 CUDA 同步计时。
+- `analyze_refinement.py` 可直接在 CPU 上复算第二轮结果。`cal_*.json` 和 `confirm_*.json` 按划分保留逐题输出；`geo` 表示词概率几何均值，`gated` 表示增加置信度门槛。`paired.json` 名称中的 `_mean` 表示先在题内平均三个种子，再按题重采样。`routes.json` 逐分支统计相对原 V2 单步的得失。
+
+## 环境与首轮运行
+
+本次环境为 WSL2、Python 3.14.4、PyTorch 2.14.1+cu130、Transformers 5.20.1，GPU 支持 BF16。安装与 Python 版本匹配的开发头文件（含 `Python.h`）后，按 PyTorch 默认 JIT 设置运行。以下命令在仓库根目录执行。
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-export TORCH_DISABLE_NATIVE_JIT=1
 python -m unittest -v
 python download.py
 python prepare.py
@@ -27,7 +49,9 @@ python analyze.py
 python figures.py
 ```
 
-已有结果可直接运行 `python analyze.py` 在 CPU 上复算 EM、F1 和配对区间。检索命中由评测时的段落文本计算。完整重跑会覆盖 `results/` 和 `checkpoints/` 中的同名文件，建议在新克隆中运行。硬件、并行计算和软件版本可引起小幅数值差异。
+已有结果可直接运行 `python analyze.py` 在 CPU 上复算首轮 EM、F1 和配对区间。检索命中由评测时的段落文本计算。完整重跑会覆盖 `results/` 和 `checkpoints/` 中的同名文件，建议在新克隆中运行。硬件、并行计算和软件版本可引起小幅数值差异。
+
+两轮主表的计时来自补装开发头文件前的同一环境，当时未启用 PyTorch 原生 JIT。补装后以默认 JIT 复核 768 道校准题，原版及几何均值版 LSR 的逐题记录、门槛路由的分支选择均与留存结果一致。主表保留同一环境下测得的时间。
 
 ## 实验顺序
 
@@ -48,7 +72,7 @@ python -m playwright install chromium
 python report.py
 ```
 
-`results/sha256.txt` 保存本次原始数据、预训练权重、索引和训练产物的散列值。本机可用 `sha256sum -c results/sha256.txt` 查验留存文件。重新训练无需逐字节相同。
+`results/sha256.txt` 与 `results/round2/sha256.txt` 保存原始数据、预训练权重、索引和两轮训练产物的散列值。本机可用 `sha256sum -c results/sha256.txt results/round2/sha256.txt` 查验留存文件。重新训练无需逐字节相同。
 
 ## 读懂记录
 

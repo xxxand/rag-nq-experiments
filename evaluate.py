@@ -71,11 +71,23 @@ def train_router(system, rows):
     return center, std, classifier.eval()
 
 
+def gated_routes(prob, closed_threshold, two_threshold):
+    """Use one retrieval whenever a rare route lacks confidence."""
+    confidence, choice = prob.max(-1)
+    accepted = ((choice == 0) & (confidence > closed_threshold)) | (
+        (choice == 2) & (confidence > two_threshold))
+    return torch.where(accepted, choice, 1)
+
+
 @torch.inference_mode()
-def adaptive(system, questions, router):
+def adaptive(system, questions, router, thresholds=None):
     center, std, classifier = router
     embedding = system.embedding(questions)
-    routes = classifier((embedding - center) / std).argmax(-1).tolist()
+    logits = classifier((embedding - center) / std)
+    if thresholds is None:
+        routes = logits.argmax(-1).tolist()
+    else:
+        routes = gated_routes(logits.softmax(-1), *thresholds).tolist()
     result = [None] * len(questions)
     for route in (0, 1, 2):
         idx = [i for i, r in enumerate(routes) if r == route]
@@ -90,7 +102,7 @@ def adaptive(system, questions, router):
     return result
 
 
-def measure(system, rows, method, router=None):
+def measure(system, rows, method, router=None, thresholds=None):
     records, seconds = [], []
     torch.cuda.reset_peak_memory_stats()
     for batch in minibatches(rows, EVAL_BATCH):
@@ -98,7 +110,7 @@ def measure(system, rows, method, router=None):
         torch.cuda.synchronize()
         start = time.perf_counter()
         if method == "adaptive":
-            outputs = adaptive(system, questions, router)
+            outputs = adaptive(system, questions, router, thresholds)
         elif method == "two":
             outputs = second_pass(system, questions, predict(system, questions, "lsr"))
         else:

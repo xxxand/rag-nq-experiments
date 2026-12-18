@@ -1,0 +1,17 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "python": "3.14.4",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "transformers": "5.20.1",
+  "seed": 42,
+  "batch": 8,
+  "epochs": 1,
+  "k": 5,
+  "source": 224,
+  "target": 16,
+  "lr": 1e-05,
+  "lsr_beta": 0.1,
+  "optimizer": "AdamW",
+  "autocast": "bfloat16"
+}

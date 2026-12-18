@@ -76,6 +76,9 @@ def predict(system, questions, method, embedding=None):
     if method == "closed":
         ids = [[] for _ in questions]
         weights = torch.ones(len(questions), 1, device="cuda")
+    elif method == "bm25":
+        scores, ids = system.bm25.search(questions)
+        weights = scores.softmax(-1)
     else:
         if embedding is None:
             embedding = system.embedding(questions)
@@ -83,7 +86,7 @@ def predict(system, questions, method, embedding=None):
         weights = scores.softmax(-1)
     encoded = system.inputs(questions, ids)
     model = system.closed if method == "closed" else system.lm
-    tokens = decode(model, encoded, weights, sequence=method in ("rag", "frozen"))
+    tokens = decode(model, encoded, weights, sequence=method in ("rag", "frozen", "bm25"))
     answers = system.tok.batch_decode(tokens, skip_special_tokens=True)
     return [{"prediction": p, "ids": group, "calls": int(bool(group))}
             for p, group in zip(answers, ids, strict=True)]

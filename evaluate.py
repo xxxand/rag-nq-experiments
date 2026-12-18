@@ -6,6 +6,7 @@ import torch
 import torch.nn.functional as F
 from transformers import T5ForConditionalGeneration
 
+from bm25 import BM25
 from inference import evaluate, predict, second_pass
 from train import CKPT, RESULTS, System, check_flant5, load, minibatches, setup, write_json
 
@@ -117,11 +118,13 @@ if __name__ == "__main__":
     # Dev always precedes test and warms up each set of model weights.
     for query, methods in [
         ("lsr_query", ["closed", "lsr", "two", "adaptive"]),
-        ("query", ["frozen", "ensemble"]),
+        ("query", ["frozen", "ensemble", "bm25"]),
         ("rag_query", ["rag"]),
     ]:
         if query != "lsr_query":
             system.init_models("rag_lm", query)
+        if "bm25" in methods:
+            system.bm25 = BM25(system.docs)
         for split in ("dev", "test"):
             for method in methods:
                 result = measure(system, splits[split], method, router)

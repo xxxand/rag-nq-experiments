@@ -25,7 +25,12 @@ code { font: 9.2pt "DejaVu Sans Mono"; }
 a { color: #006963; text-decoration: none; }
 table { border-collapse: collapse; width: 100%; font-size: 9.55pt; margin: 3mm 0 2mm; }
 td, th { padding: 1.17mm 1.8mm; text-align: right; font-variant-numeric: tabular-nums; }
-section:last-child :is(td, th) { padding-block: .72mm; }
+section:nth-child(3) :is(td, th) { text-align: left; }
+section:nth-child(n+3) :is(td, th) { padding-block: .72mm; }
+section:first-child table:first-of-type :is(td, th):nth-child(2) { text-align: left; }
+section:first-child table:first-of-type td:not(:first-child) strong { color: #006963; }
+section:is(:nth-child(2), :last-child) tbody tr:nth-child(-n+3) td { background: #e7f3f2; }
+section:is(:nth-child(2), :last-child) tbody tr:nth-child(3) td { border-bottom: 1pt solid #478b87; }
 td:first-child, th:first-child { text-align: left; }
 th { color: white; background: #174464; }
 tr:nth-child(even) td { background: #f0f5f7; }

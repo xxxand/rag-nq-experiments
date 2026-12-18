@@ -1,0 +1,42 @@
+{
+  "adaptive": [
+    {
+      "calls": 0,
+      "lost": 188,
+      "tied": 458,
+      "won": 15
+    },
+    {
+      "calls": 1,
+      "lost": 0,
+      "tied": 895,
+      "won": 0
+    },
+    {
+      "calls": 2,
+      "lost": 18,
+      "tied": 466,
+      "won": 8
+    }
+  ],
+  "gated": [
+    {
+      "calls": 0,
+      "lost": 43,
+      "tied": 111,
+      "won": 6
+    },
+    {
+      "calls": 1,
+      "lost": 0,
+      "tied": 1887,
+      "won": 0
+    },
+    {
+      "calls": 2,
+      "lost": 0,
+      "tied": 1,
+      "won": 0
+    }
+  ]
+}

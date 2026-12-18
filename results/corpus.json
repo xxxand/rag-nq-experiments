@@ -1,0 +1,13 @@
+{
+  "source_rows": 8757,
+  "distinct_questions": 8757,
+  "pool_depth": 15,
+  "documents": 105520,
+  "seed": 42,
+  "splits": {
+    "reader_train": 3072,
+    "router_train": 1536,
+    "dev": 256,
+    "test": 1024
+  }
+}

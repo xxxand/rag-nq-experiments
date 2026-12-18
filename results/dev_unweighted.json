@@ -1,0 +1,3802 @@
+{
+  "batch_seconds": [
+    0.5735420720011462,
+    0.229322567998679,
+    0.40849622299901966,
+    0.43411762999858183,
+    0.38367041499986954,
+    0.3863967159995809,
+    0.31675779499892087,
+    0.37409501199908846,
+    0.45927983799992944,
+    0.3454957039994042,
+    0.3198683959999471,
+    0.35410280599899124,
+    0.46547024000028614,
+    0.42293382699972426,
+    0.6340448899991316,
+    0.2589316779994988
+  ],
+  "records": [
+    {
+      "id": 8126,
+      "prediction": "1969",
+      "ids": [
+        7227,
+        14738,
+        105054,
+        36543,
+        57719
+      ],
+      "calls": 2,
+      "first_ids": [
+        7227,
+        14738,
+        36543,
+        105054,
+        57719
+      ],
+      "draft": "1969",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 4630,
+      "prediction": "carbon–oxygen bond",
+      "ids": [
+        89024,
+        11808,
+        26503,
+        47960,
+        54960
+      ],
+      "calls": 2,
+      "first_ids": [
+        26503,
+        47960,
+        89024,
+        54960,
+        11808
+      ],
+      "draft": "carbon–oxygen bond",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 1797,
+      "prediction": "Margot Robbie",
+      "ids": [
+        1727,
+        16801,
+        93564,
+        6321,
+        100244
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 458,
+      "prediction": "England",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5662,
+      "prediction": "the Chambers Brothers",
+      "ids": [
+        12695,
+        5191,
+        69502,
+        76323,
+        41720
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 2183,
+      "prediction": "October 7, 2008",
+      "ids": [
+        2090,
+        93853,
+        17135,
+        73641,
+        9693
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 6610,
+      "prediction": "174",
+      "ids": [
+        6002,
+        28142,
+        20877,
+        35339,
+        61858
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6273,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6023,
+      "prediction": "Finale",
+      "ids": [
+        27643,
+        32023,
+        74217,
+        24238,
+        69788
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8708,
+      "prediction": "Earth",
+      "ids": [
+        15198,
+        22577,
+        51225,
+        37006,
+        7703
+      ],
+      "calls": 2,
+      "first_ids": [
+        15198,
+        51225,
+        22577,
+        7703,
+        37006
+      ],
+      "draft": "Earth",
+      "em": 0,
+      "f1": 0.4,
+      "hit": false
+    },
+    {
+      "id": 1906,
+      "prediction": "six",
+      "ids": [
+        31466,
+        52777,
+        38628,
+        24232,
+        9451
+      ],
+      "calls": 2,
+      "first_ids": [
+        31466,
+        38628,
+        52777,
+        9451,
+        24232
+      ],
+      "draft": "six",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 2928,
+      "prediction": "the 18th century",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6468,
+      "prediction": "After a long-standing relationship with Elena",
+      "ids": [
+        42366,
+        5889,
+        97151,
+        28029,
+        49465
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4835,
+      "prediction": "rights of freedom of expression",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.25,
+      "hit": false
+    },
+    {
+      "id": 479,
+      "prediction": "Los Angeles Clippers",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2301,
+      "prediction": "eight",
+      "ids": [
+        31797,
+        70058,
+        35147,
+        46070,
+        38967
+      ],
+      "calls": 2,
+      "first_ids": [
+        31797,
+        38967,
+        24575,
+        103738,
+        46070
+      ],
+      "draft": "eight",
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 4938,
+      "prediction": "United States Virgin Islands",
+      "ids": [
+        4544,
+        48207,
+        12080,
+        26759,
+        100303
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7510,
+      "prediction": "tertiary",
+      "ids": [
+        21616,
+        14236,
+        6732,
+        98343,
+        14709
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 6595,
+      "prediction": "1865",
+      "ids": [
+        24043,
+        14581,
+        5081,
+        12591,
+        7066
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 213,
+      "prediction": "May 1, 1985",
+      "ids": [
+        7940,
+        22800,
+        211,
+        37223,
+        33902
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 5351,
+      "prediction": "a 68",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2215,
+      "prediction": "October 1, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 5706,
+      "prediction": "Gig Harbor, Washington",
+      "ids": [
+        5230,
+        12731,
+        20114,
+        34604,
+        81575
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 5666,
+      "prediction": "a year",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4115,
+      "prediction": "U.S.",
+      "ids": [
+        3819,
+        65689,
+        18780,
+        756,
+        81918
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": true
+    },
+    {
+      "id": 5142,
+      "prediction": "William Bruce Mumford",
+      "ids": [
+        41285,
+        51387,
+        4723,
+        12257,
+        62267
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 2818,
+      "prediction": "a song",
+      "ids": [
+        2675,
+        25015,
+        10247,
+        68533,
+        66693
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7785,
+      "prediction": "Ireland",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5798,
+      "prediction": "Jon Arryn",
+      "ids": [
+        12813,
+        5314,
+        62786,
+        96630,
+        41826
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 3929,
+      "prediction": "June 1, 1861",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5169,
+      "prediction": "2",
+      "ids": [
+        19667,
+        41305,
+        6781,
+        34157,
+        48408
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5821,
+      "prediction": "Gusau",
+      "ids": [
+        12832,
+        71998,
+        32022,
+        6644,
+        74044
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 159,
+      "prediction": "John William",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6696,
+      "prediction": "Ronald Reagan",
+      "ids": [
+        35414,
+        27530,
+        49656,
+        29389,
+        103345
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 8369,
+      "prediction": "April 1",
+      "ids": [
+        14932,
+        64791,
+        8221,
+        22300,
+        7424
+      ],
+      "calls": 2,
+      "first_ids": [
+        14932,
+        28377,
+        502,
+        37461,
+        7424
+      ],
+      "draft": "March 29",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 4307,
+      "prediction": "Abu",
+      "ids": [
+        9028,
+        71192,
+        7621,
+        15125,
+        57471
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 6007,
+      "prediction": "Noel Fielding",
+      "ids": [
+        56050,
+        34852,
+        10174,
+        5502,
+        41995
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 5784,
+      "prediction": "Sonny Rollins",
+      "ids": [
+        5300,
+        34667,
+        48908,
+        85137,
+        27459
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 4878,
+      "prediction": "Carrie",
+      "ids": [
+        4492,
+        102575,
+        25643,
+        12029,
+        22241
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 4833,
+      "prediction": "Nike",
+      "ids": [
+        55130,
+        29394,
+        72820,
+        89176,
+        24
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": false
+    },
+    {
+      "id": 6208,
+      "prediction": "13 July 1955",
+      "ids": [
+        13167,
+        27810,
+        76741,
+        41657,
+        63120
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 718,
+      "prediction": "the southeastern part of the United States",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7407,
+      "prediction": "John McEnroe",
+      "ids": [
+        6654,
+        14158,
+        57167,
+        43124,
+        21532
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 6559,
+      "prediction": "monsoon",
+      "ids": [
+        84399,
+        70826,
+        57113,
+        91135,
+        97789
+      ],
+      "calls": 2,
+      "first_ids": [
+        20835,
+        70826,
+        7214,
+        5961,
+        28103
+      ],
+      "draft": "monsoon",
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4511,
+      "prediction": "Sylva, North Carolina",
+      "ids": [
+        33624,
+        1701,
+        12037,
+        4499,
+        41065
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 7595,
+      "prediction": "2017",
+      "ids": [
+        24123,
+        28942,
+        1708,
+        39677,
+        11667
+      ],
+      "calls": 2,
+      "first_ids": [
+        24123,
+        1708,
+        31357,
+        38533,
+        11667
+      ],
+      "draft": "2016",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 4086,
+      "prediction": "India",
+      "ids": [
+        81896,
+        26050,
+        66728,
+        33145,
+        33282
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 8328,
+      "prediction": "The Beatles",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5629,
+      "prediction": "China",
+      "ids": [
+        52795,
+        14542,
+        9475,
+        15701,
+        5163
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 283,
+      "prediction": "2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7714,
+      "prediction": "Rob Reiner",
+      "ids": [
+        29038,
+        21775,
+        6891,
+        36213,
+        103421
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.5,
+      "hit": true
+    },
+    {
+      "id": 3653,
+      "prediction": "India",
+      "ids": [
+        94951,
+        92787,
+        68209,
+        1166,
+        26452
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6008,
+      "prediction": "1967",
+      "ids": [
+        11660,
+        50,
+        26363,
+        19064,
+        93934
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 7247,
+      "prediction": "10",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1533,
+      "prediction": "Jennifer Taylor",
+      "ids": [
+        16015,
+        866,
+        45458,
+        5948,
+        66296
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1758,
+      "prediction": "Joe Miller",
+      "ids": [
+        41575,
+        55636,
+        76183,
+        12544,
+        103052
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": true
+    },
+    {
+      "id": 5432,
+      "prediction": "eight",
+      "ids": [
+        4992,
+        48636,
+        27171,
+        19888,
+        12505
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 4926,
+      "prediction": "the paw",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3495,
+      "prediction": "Nicolaus Copernicus",
+      "ids": [
+        25246,
+        46718,
+        47038,
+        67809,
+        10480
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 4986,
+      "prediction": "1950s",
+      "ids": [
+        12120,
+        4585,
+        34001,
+        47558,
+        62144
+      ],
+      "calls": 2,
+      "first_ids": [
+        12120,
+        4585,
+        34001,
+        82588,
+        102663
+      ],
+      "draft": "1950s",
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8548,
+      "prediction": "Mia Thermopolis",
+      "ids": [
+        15081,
+        7575,
+        23095,
+        64962,
+        22448
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 4856,
+      "prediction": "\"The Last of Us\"",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3235,
+      "prediction": "around 9 days after ovulation",
+      "ids": [
+        3043,
+        25360,
+        100190,
+        90477,
+        18437
+      ],
+      "calls": 2,
+      "first_ids": [
+        3043,
+        100190,
+        25360,
+        67612,
+        9295
+      ],
+      "draft": "around 9 days after ovulation",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 3548,
+      "prediction": "Germany",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1376,
+      "prediction": "William Faulkner",
+      "ids": [
+        45328,
+        40058,
+        38199,
+        1336,
+        94051
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6240,
+      "prediction": "Ridley Scott",
+      "ids": [
+        42183,
+        83583,
+        27836,
+        49280,
+        103637
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 3776,
+      "prediction": "India",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 349,
+      "prediction": "River Phoenix",
+      "ids": [
+        15550,
+        72206,
+        85717,
+        22910,
+        51540
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6807,
+      "prediction": "1666",
+      "ids": [
+        6165,
+        77203,
+        21042,
+        42633,
+        28298
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7763,
+      "prediction": "Steve Goodman",
+      "ids": [
+        6658,
+        28794,
+        14162,
+        70713,
+        6931
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 753,
+      "prediction": "226",
+      "ids": [
+        51857,
+        737,
+        63745,
+        15898,
+        40208
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 1055,
+      "prediction": "Evvie McKinney",
+      "ids": [
+        17482,
+        59032,
+        2463,
+        24819,
+        16161
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 7366,
+      "prediction": "Stalin",
+      "ids": [
+        14120,
+        64009,
+        70847,
+        91154,
+        97808
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 1619,
+      "prediction": "Vivienne Segal",
+      "ids": [
+        1562,
+        9199,
+        66362,
+        86708,
+        73192
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 528,
+      "prediction": "Sachin Tendulkar",
+      "ids": [
+        72754,
+        11398,
+        26113,
+        37476,
+        63341
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 5846,
+      "prediction": "freedom of speech and expression",
+      "ids": [
+        41864,
+        20229,
+        27511,
+        96667,
+        5357
+      ],
+      "calls": 2,
+      "first_ids": [
+        20229,
+        27511,
+        96667,
+        5357,
+        12856
+      ],
+      "draft": "freedom of speech and expression",
+      "em": 0,
+      "f1": 0.8,
+      "hit": true
+    },
+    {
+      "id": 6505,
+      "prediction": "233",
+      "ids": [
+        83789,
+        70170,
+        13414,
+        28060,
+        5920
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 2120,
+      "prediction": "10",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 688,
+      "prediction": "Perpetua",
+      "ids": [
+        30462,
+        65622,
+        3013,
+        99390,
+        51805
+      ],
+      "calls": 2,
+      "first_ids": [
+        65622,
+        30462,
+        37611,
+        51805,
+        3013
+      ],
+      "draft": "Perpetua",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 3049,
+      "prediction": "Topeka, Kansas",
+      "ids": [
+        39578,
+        977,
+        92952,
+        23460,
+        32421
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 7634,
+      "prediction": "Akbar",
+      "ids": [
+        71063,
+        65841,
+        14338,
+        5745,
+        85310
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 1623,
+      "prediction": "13",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4751,
+      "prediction": "J. R. R. Tolkien",
+      "ids": [
+        11921,
+        19307,
+        26609,
+        87257,
+        4116
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1820,
+      "prediction": "Paul",
+      "ids": [
+        38568,
+        18416,
+        9377,
+        16821,
+        76187
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 5877,
+      "prediction": "Robert",
+      "ids": [
+        89985,
+        48979,
+        103351,
+        76489,
+        12879
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 5578,
+      "prediction": "Westwood One",
+      "ids": [
+        62613,
+        16952,
+        38691,
+        69435,
+        15898
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 6414,
+      "prediction": "Southampton",
+      "ids": [
+        19157,
+        64028,
+        35185,
+        75478,
+        95677
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 8109,
+      "prediction": "1903",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 834,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5248,
+      "prediction": "1990",
+      "ids": [
+        12870,
+        4819,
+        27724,
+        62837,
+        48970
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 775,
+      "prediction": "a year",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2046,
+      "prediction": "Furnace Creek Ranch",
+      "ids": [
+        22549,
+        24351,
+        9573,
+        17011,
+        1961
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 5350,
+      "prediction": "The Tab",
+      "ids": [
+        82872,
+        12435,
+        9616,
+        34310,
+        38789
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8704,
+      "prediction": "The Miracles",
+      "ids": [
+        22573,
+        15196,
+        7700,
+        71891,
+        37002
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 3704,
+      "prediction": "August 1949",
+      "ids": [
+        3457,
+        11001,
+        5127,
+        12635,
+        25733
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 8092,
+      "prediction": "Emma Lazarus",
+      "ids": [
+        35442,
+        90680,
+        21714,
+        6109,
+        20984
+      ],
+      "calls": 2,
+      "first_ids": [
+        6109,
+        20984,
+        35442,
+        84785,
+        7019
+      ],
+      "draft": "Emma Lazarus",
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 254,
+      "prediction": "January 5, 1957",
+      "ids": [
+        22837,
+        250,
+        5313,
+        76427,
+        72132
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 8749,
+      "prediction": "the testicles",
+      "ids": [
+        6159,
+        1556,
+        73279,
+        100190,
+        90724
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 2131,
+      "prediction": "English rock band Deep Purple",
+      "ids": [
+        24430,
+        2042,
+        31658,
+        17086,
+        38823
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.5714285714285714,
+      "hit": true
+    },
+    {
+      "id": 2448,
+      "prediction": "the real estate industry",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7525,
+      "prediction": "Bunny",
+      "ids": [
+        98822,
+        50056,
+        78668,
+        12706,
+        9157
+      ],
+      "calls": 2,
+      "first_ids": [
+        12706,
+        50056,
+        78668,
+        5202,
+        98822
+      ],
+      "draft": "rabbit",
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4206,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5018,
+      "prediction": "1946",
+      "ids": [
+        4613,
+        13187,
+        26829,
+        56229,
+        74611
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5605,
+      "prediction": "St Andrews",
+      "ids": [
+        5144,
+        48774,
+        27318,
+        58114,
+        34084
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": true
+    },
+    {
+      "id": 4825,
+      "prediction": "2007",
+      "ids": [
+        11982,
+        4447,
+        33872,
+        26665,
+        19370
+      ],
+      "calls": 2,
+      "first_ids": [
+        11982,
+        4447,
+        33872,
+        26665,
+        68853
+      ],
+      "draft": "2007",
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5014,
+      "prediction": "John Lennox",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7250,
+      "prediction": "Montgolfier brothers",
+      "ids": [
+        6527,
+        35848,
+        28663,
+        42995,
+        20035
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 2685,
+      "prediction": "1927",
+      "ids": [
+        2555,
+        40685,
+        24905,
+        28643,
+        17566
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 7220,
+      "prediction": "Greek mythology",
+      "ids": [
+        50064,
+        28636,
+        6500,
+        42967,
+        63895
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.4,
+      "hit": false
+    },
+    {
+      "id": 330,
+      "prediction": "Patrick Henry",
+      "ids": [
+        326,
+        85703,
+        68307,
+        68623,
+        38166
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 2492,
+      "prediction": "curriculum",
+      "ids": [
+        2379,
+        39130,
+        16625,
+        67037,
+        42741
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8716,
+      "prediction": "Martin Freeman",
+      "ids": [
+        54485,
+        92157,
+        49034,
+        41940,
+        59650
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7620,
+      "prediction": "freedom of speech",
+      "ids": [
+        71054,
+        33864,
+        14329,
+        11991,
+        104679
+      ],
+      "calls": 2,
+      "first_ids": [
+        71054,
+        6818,
+        11991,
+        14329,
+        21706
+      ],
+      "draft": "freedom of speech",
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 7047,
+      "prediction": "June 30, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8485,
+      "prediction": "1917",
+      "ids": [
+        71724,
+        7521,
+        15028,
+        58001,
+        22392
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 3795,
+      "prediction": "a dacite",
+      "ids": [
+        84379,
+        3540,
+        68041,
+        11080,
+        40171
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5449,
+      "prediction": "Vajpayee",
+      "ids": [
+        12520,
+        7401,
+        76160,
+        5008,
+        96363
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5073,
+      "prediction": "January 11, 2004",
+      "ids": [
+        4282,
+        40860,
+        12192,
+        71962,
+        48616
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 1700,
+      "prediction": "Antoine Lavoisier",
+      "ids": [
+        24058,
+        1637,
+        7656,
+        31293,
+        16719
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 2935,
+      "prediction": "59",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4390,
+      "prediction": "September 27, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 989,
+      "prediction": "Freddie Prinze",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3330,
+      "prediction": "Plymouth",
+      "ids": [
+        60855,
+        28119,
+        5976,
+        3835,
+        38882
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 2572,
+      "prediction": "the Gospel of Luke",
+      "ids": [
+        2454,
+        39195,
+        56125,
+        97786,
+        80707
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5910,
+      "prediction": "Emanuel Sweden",
+      "ids": [
+        49009,
+        45527,
+        5414,
+        20283,
+        38410
+      ],
+      "calls": 2,
+      "first_ids": [
+        5414,
+        49009,
+        20283,
+        12908,
+        27566
+      ],
+      "draft": "Immanuel Kant",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 5237,
+      "prediction": "the Antarctic",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5625,
+      "prediction": "1897",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 865,
+      "prediction": "Batman",
+      "ids": [
+        58884,
+        79386,
+        72717,
+        8662,
+        6986
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1273,
+      "prediction": "John Lennon",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 892,
+      "prediction": "June 14, 1954",
+      "ids": [
+        870,
+        8158,
+        36927,
+        16019,
+        37787
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 5376,
+      "prediction": "1971",
+      "ids": [
+        841,
+        10538,
+        2981,
+        87900,
+        21465
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 1660,
+      "prediction": "the atrioventricular node",
+      "ids": [
+        38442,
+        506,
+        5007,
+        85850,
+        8226
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.5,
+      "hit": true
+    },
+    {
+      "id": 611,
+      "prediction": "singer",
+      "ids": [
+        599,
+        23122,
+        8314,
+        72403,
+        85925
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 7695,
+      "prediction": "Frodo",
+      "ids": [
+        21762,
+        29021,
+        84663,
+        43356,
+        36198
+      ],
+      "calls": 2,
+      "first_ids": [
+        21762,
+        36198,
+        84663,
+        101740,
+        88349
+      ],
+      "draft": "Frodo",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 2227,
+      "prediction": "Anthony A. \"Tony\" Wager",
+      "ids": [
+        93890,
+        46013,
+        66830,
+        100563,
+        38901
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3708,
+      "prediction": "Scott Takeda",
+      "ids": [
+        11004,
+        18440,
+        35974,
+        3461,
+        70879
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 2605,
+      "prediction": "Titanic",
+      "ids": [],
+      "calls": 0,
+      "em": 1,
+      "f1": 1.0,
+      "hit": false
+    },
+    {
+      "id": 2672,
+      "prediction": "a sexy sexy sexy s",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5807,
+      "prediction": "1883",
+      "ids": [
+        6109,
+        20984,
+        35442,
+        6827,
+        21714
+      ],
+      "calls": 2,
+      "first_ids": [
+        6109,
+        20984,
+        6827,
+        35442,
+        8760
+      ],
+      "draft": "1883",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 2580,
+      "prediction": "Ferrari",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2138,
+      "prediction": "hydroxy group",
+      "ids": [
+        59909,
+        31665,
+        2049,
+        9655,
+        100496
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2389,
+      "prediction": "Beatles for Sale",
+      "ids": [
+        2285,
+        9880,
+        24654,
+        100692,
+        87304
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 6411,
+      "prediction": "The Daily Mail",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1070,
+      "prediction": "Leslie Bricusse",
+      "ids": [
+        86168,
+        34359,
+        55093,
+        105410,
+        76127
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6510,
+      "prediction": "John Adams",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6107,
+      "prediction": "2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6674,
+      "prediction": "SDF",
+      "ids": [
+        6057,
+        13548,
+        103968,
+        35395,
+        63473
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 613,
+      "prediction": "radial",
+      "ids": [
+        3556,
+        68147,
+        98694,
+        68055,
+        51095
+      ],
+      "calls": 2,
+      "first_ids": [
+        3556,
+        33051,
+        68055,
+        16793,
+        98694
+      ],
+      "draft": "b",
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3230,
+      "prediction": "1803",
+      "ids": [
+        25356,
+        10598,
+        631,
+        3041,
+        32574
+      ],
+      "calls": 2,
+      "first_ids": [
+        25356,
+        3041,
+        631,
+        10598,
+        7733
+      ],
+      "draft": "1803",
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 1093,
+      "prediction": "lymphatic system",
+      "ids": [
+        1067,
+        52136,
+        8738,
+        30795,
+        65941
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 5162,
+      "prediction": "equivalence",
+      "ids": [
+        102801,
+        89439,
+        88540,
+        55390,
+        23184
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 782,
+      "prediction": "a note",
+      "ids": [
+        765,
+        15923,
+        30540,
+        8463,
+        44841
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4757,
+      "prediction": "Debbie Harry",
+      "ids": [
+        3738,
+        83840,
+        13469,
+        35317,
+        27598
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7095,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5060,
+      "prediction": "Galadriel Galadriel",
+      "ids": [
+        12180,
+        4645,
+        3252,
+        48312,
+        82639
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": true
+    },
+    {
+      "id": 3051,
+      "prediction": "the ear",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3383,
+      "prediction": "Montell Jordan",
+      "ids": [
+        3176,
+        25475,
+        18165,
+        10731,
+        53975
+      ],
+      "calls": 2,
+      "first_ids": [
+        3176,
+        10731,
+        25475,
+        18165,
+        32697
+      ],
+      "draft": "Montell Jordan",
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 4257,
+      "prediction": "August 14, 1935",
+      "ids": [
+        54673,
+        9004,
+        1354,
+        9777,
+        29846
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 7938,
+      "prediction": "António Egas Moniz",
+      "ids": [
+        7071,
+        98226,
+        29210,
+        64459,
+        21948
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 359,
+      "prediction": "primary",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 5071,
+      "prediction": "1998",
+      "ids": [
+        12191,
+        26872,
+        7284,
+        41223,
+        43761
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 2292,
+      "prediction": "September 27, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1166,
+      "prediction": "Kristen Stewart",
+      "ids": [
+        72825,
+        62466,
+        45443,
+        70976,
+        79616
+      ],
+      "calls": 2,
+      "first_ids": [
+        72825,
+        79616,
+        62466,
+        45443,
+        12464
+      ],
+      "draft": "Kristen Stewart",
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6301,
+      "prediction": "Fortinbras",
+      "ids": [
+        83635,
+        5746,
+        97019,
+        27886,
+        20949
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 4030,
+      "prediction": "Jace Lee Norman",
+      "ids": [
+        51470,
+        30108,
+        7991,
+        34138,
+        31634
+      ],
+      "calls": 2,
+      "first_ids": [
+        3743,
+        4727,
+        34138,
+        51470,
+        30108
+      ],
+      "draft": "Jace Lee",
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6662,
+      "prediction": "John Rawls",
+      "ids": [
+        6045,
+        28181,
+        90616,
+        49626,
+        63464
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 1951,
+      "prediction": "The Dillards",
+      "ids": [
+        16927,
+        38669,
+        17431,
+        59756,
+        15683
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 4340,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1680,
+      "prediction": "North",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 851,
+      "prediction": "Blade",
+      "ids": [
+        8525,
+        99515,
+        27144,
+        102138,
+        51941
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7904,
+      "prediction": "fearful response",
+      "ids": [
+        3806,
+        11344,
+        7043,
+        18767,
+        29185
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 3082,
+      "prediction": "2000",
+      "ids": [
+        32450,
+        25230,
+        10466,
+        87838,
+        2908
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 11,
+      "prediction": "near the poles",
+      "ids": [
+        11,
+        7755,
+        44212,
+        78715,
+        22629
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.4,
+      "hit": true
+    },
+    {
+      "id": 5320,
+      "prediction": "Thomas Dolby",
+      "ids": [
+        4888,
+        19795,
+        12410,
+        48541,
+        34284
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 6863,
+      "prediction": "Arsenal",
+      "ids": [
+        14441,
+        71157,
+        93405,
+        104107,
+        91460
+      ],
+      "calls": 2,
+      "first_ids": [
+        104107,
+        13695,
+        63619,
+        14646,
+        28340
+      ],
+      "draft": "Arsenal",
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 6048,
+      "prediction": "lion",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4436,
+      "prediction": "Bagheera",
+      "ids": [
+        7621,
+        101736,
+        15125,
+        42452,
+        33559
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7323,
+      "prediction": "Christopher Judge",
+      "ids": [
+        30423,
+        91118,
+        28719,
+        50144,
+        57096
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 195,
+      "prediction": "Nicola",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3359,
+      "prediction": "a hot dog",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5603,
+      "prediction": "Jack Haley",
+      "ids": [
+        7526,
+        22397,
+        34885,
+        25181,
+        3728
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 1233,
+      "prediction": "Washington, D.C.",
+      "ids": [
+        1202,
+        16314,
+        30910,
+        86401,
+        8860
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.5,
+      "hit": true
+    },
+    {
+      "id": 2008,
+      "prediction": "five 60-minute episodes",
+      "ids": [
+        1926,
+        9540,
+        38717,
+        80264,
+        87005
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.5,
+      "hit": true
+    },
+    {
+      "id": 6821,
+      "prediction": "Greg Reeves",
+      "ids": [
+        28307,
+        13665,
+        6176,
+        93538,
+        50091
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 1600,
+      "prediction": "Hamilton",
+      "ids": [
+        104203,
+        73179,
+        16832,
+        85870,
+        93414
+      ],
+      "calls": 2,
+      "first_ids": [
+        1544,
+        9183,
+        23975,
+        45509,
+        16631
+      ],
+      "draft": "Thomas Jefferson",
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4041,
+      "prediction": "1950",
+      "ids": [
+        61395,
+        18724,
+        33241,
+        26011,
+        81865
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3016,
+      "prediction": "India",
+      "ids": [
+        2849,
+        10410,
+        17847,
+        87789,
+        25180
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 6953,
+      "prediction": "to be the cornerstone of the South African nuclear program",
+      "ids": [
+        6290,
+        13777,
+        35615,
+        84123,
+        38910
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5672,
+      "prediction": "63",
+      "ids": [
+        1232,
+        83129,
+        63198,
+        33055,
+        25825
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7990,
+      "prediction": "Portugal",
+      "ids": [
+        9423,
+        50667,
+        77710,
+        7112,
+        2959
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6951,
+      "prediction": "May 16, 2018",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2388,
+      "prediction": "John Adams",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1643,
+      "prediction": "Darius Perkins",
+      "ids": [
+        1586,
+        9223,
+        66381,
+        16666,
+        100123
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 6405,
+      "prediction": "President",
+      "ids": [
+        97105,
+        5833,
+        13330,
+        20702,
+        42313
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 65,
+      "prediction": "Linsey Godfrey",
+      "ids": [
+        7804,
+        37101,
+        74146,
+        78760,
+        29938
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 7748,
+      "prediction": "Liberty Lettice",
+      "ids": [
+        21804,
+        57437,
+        64308,
+        43401,
+        91454
+      ],
+      "calls": 2,
+      "first_ids": [
+        21804,
+        91454,
+        36241,
+        64308,
+        43401
+      ],
+      "draft": "Kristen Stewart",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 8136,
+      "prediction": "fibula",
+      "ids": [
+        57726,
+        36553,
+        22116,
+        91732,
+        71454
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 707,
+      "prediction": "Jason Winston",
+      "ids": [
+        6496,
+        13989,
+        32841,
+        15860,
+        73022
+      ],
+      "calls": 2,
+      "first_ids": [
+        15860,
+        692,
+        8398,
+        21840,
+        35440
+      ],
+      "draft": "Alex Roe",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 5064,
+      "prediction": "a man",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7776,
+      "prediction": "John Wayne",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2312,
+      "prediction": "the ventricles",
+      "ids": [
+        11853,
+        17250,
+        26544,
+        4318,
+        46081
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 3810,
+      "prediction": "Sir Alec Jeffreys",
+      "ids": [
+        47297,
+        25821,
+        38609,
+        34558,
+        86141
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8188,
+      "prediction": "tropical forests",
+      "ids": [
+        105099,
+        29415,
+        64648,
+        91770,
+        43755
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3284,
+      "prediction": "1985",
+      "ids": [
+        35374,
+        3088,
+        87991,
+        13527,
+        77085
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 4836,
+      "prediction": "Bradley Cooper",
+      "ids": [
+        9147,
+        1503,
+        392,
+        80192,
+        59677
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4225,
+      "prediction": "Key",
+      "ids": [
+        4313,
+        66806,
+        36317,
+        104865,
+        19239
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 1828,
+      "prediction": "May 15, 2008",
+      "ids": [
+        31403,
+        100267,
+        52715,
+        9385,
+        86861
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 5512,
+      "prediction": "a sexy sexy sexy s",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 431,
+      "prediction": "80",
+      "ids": [
+        423,
+        27599,
+        8144,
+        5451,
+        41947
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 6707,
+      "prediction": "the same backward as forward",
+      "ids": [
+        20960,
+        6085,
+        1581,
+        48864,
+        6293
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 7636,
+      "prediction": "Constance Wu",
+      "ids": [
+        98012,
+        4490,
+        34331,
+        6828,
+        95910
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8739,
+      "prediction": "John Carney",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4682,
+      "prediction": "upper class",
+      "ids": [
+        4324,
+        48003,
+        11858,
+        61904,
+        19249
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 6111,
+      "prediction": "July 10, 1963",
+      "ids": [
+        13084,
+        42084,
+        5592,
+        90175,
+        20458
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 2222,
+      "prediction": "intracellular proteins",
+      "ids": [
+        80429,
+        24088,
+        102621,
+        21992,
+        99800
+      ],
+      "calls": 2,
+      "first_ids": [
+        80429,
+        97385,
+        9727,
+        2126,
+        59978
+      ],
+      "draft": "intracellular proteins",
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2620,
+      "prediction": "a snort",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7984,
+      "prediction": "Michael Rooker",
+      "ids": [
+        14619,
+        29248,
+        36428,
+        43584,
+        84098
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 5316,
+      "prediction": "Santos",
+      "ids": [
+        4884,
+        55511,
+        9027,
+        16260,
+        30861
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7702,
+      "prediction": "1977",
+      "ids": [
+        14395,
+        51852,
+        29028,
+        22876,
+        20520
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6701,
+      "prediction": "Hank Williams Jr.",
+      "ids": [
+        6080,
+        90649,
+        63497,
+        76323,
+        77127
+      ],
+      "calls": 2,
+      "first_ids": [
+        6080,
+        90649,
+        28214,
+        89857,
+        41745
+      ],
+      "draft": "Hank Williams Jr.",
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 3435,
+      "prediction": "John C. Scott",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4529,
+      "prediction": "John McKinley",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 289,
+      "prediction": "July 10, 1754",
+      "ids": [
+        285,
+        8011,
+        30128,
+        15494,
+        58434
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.5,
+      "hit": true
+    },
+    {
+      "id": 1466,
+      "prediction": "Magadha",
+      "ids": [
+        9066,
+        31108,
+        1421,
+        16516,
+        38278
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 1229,
+      "prediction": "New York Yankees",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7696,
+      "prediction": "Roger Daltrey",
+      "ids": [
+        36199,
+        27438,
+        29022,
+        69575,
+        104735
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 6874,
+      "prediction": "Sachin Tendulkar",
+      "ids": [
+        72754,
+        11398,
+        26113,
+        33344,
+        44635
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 3864,
+      "prediction": "March 5, 2014",
+      "ids": [
+        61263,
+        47341,
+        3599,
+        81732,
+        68098
+      ],
+      "calls": 2,
+      "first_ids": [
+        47341,
+        61263,
+        81732,
+        3599,
+        68098
+      ],
+      "draft": "March 1994",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 6682,
+      "prediction": "Michael Beldoch",
+      "ids": [
+        20940,
+        6064,
+        13554,
+        49643,
+        63480
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 2003,
+      "prediction": "Tatyana Marisol Ali",
+      "ids": [
+        1922,
+        10687,
+        33909,
+        53246,
+        10241
+      ],
+      "calls": 2,
+      "first_ids": [
+        1922,
+        10687,
+        10241,
+        53246,
+        26873
+      ],
+      "draft": "Tatyana Marisol Ali",
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 8019,
+      "prediction": "The Lady Gaga",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 360,
+      "prediction": "a slender slender slender",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 7724,
+      "prediction": "South Africa",
+      "ids": [
+        98074,
+        14412,
+        36219,
+        57415,
+        84684
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 7756,
+      "prediction": "thrice",
+      "ids": [
+        46996,
+        74618,
+        25523,
+        45457,
+        46793
+      ],
+      "calls": 2,
+      "first_ids": [
+        25523,
+        46996,
+        74618,
+        45457,
+        86645
+      ],
+      "draft": "thrice",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 7217,
+      "prediction": "September 28, 2017",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.3333333333333333,
+      "hit": false
+    },
+    {
+      "id": 944,
+      "prediction": "13",
+      "ids": [
+        920,
+        23412,
+        30674,
+        104338,
+        52019
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6470,
+      "prediction": "Los Angeles Dodgers",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 6968,
+      "prediction": "Jennifer Lawrence",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2089,
+      "prediction": "April 3, 2017",
+      "ids": [
+        2001,
+        9611,
+        31620,
+        17049,
+        52927
+      ],
+      "calls": 2,
+      "first_ids": [
+        9611,
+        2001,
+        78084,
+        52927,
+        84847
+      ],
+      "draft": "April 19, 2017",
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 1288,
+      "prediction": "The UK Parliament supports the monarch and some other members of the House of Windsor financially",
+      "ids": [
+        1254,
+        38120,
+        99847,
+        16359,
+        66093
+      ],
+      "calls": 2,
+      "first_ids": [
+        1254,
+        38120,
+        66093,
+        86447,
+        99847
+      ],
+      "draft": "The UK Parliament supports the monarch and some other members of the House of Windsor financially",
+      "em": 0,
+      "f1": 0.11764705882352941,
+      "hit": true
+    },
+    {
+      "id": 3012,
+      "prediction": "13",
+      "ids": [
+        32388,
+        34041,
+        17843,
+        4095,
+        378
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 4870,
+      "prediction": "passerine",
+      "ids": [
+        4485,
+        12023,
+        33906,
+        95905,
+        41052
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "hit": true
+    },
+    {
+      "id": 5522,
+      "prediction": "Lovers",
+      "ids": [
+        5069,
+        34456,
+        27250,
+        19965,
+        9755
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 5689,
+      "prediction": "a baseball pitch",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 454,
+      "prediction": "10",
+      "ids": [
+        446,
+        30264,
+        8167,
+        44581,
+        92537
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 2950,
+      "prediction": "10",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8385,
+      "prediction": "gender",
+      "ids": [
+        25373,
+        18536,
+        40189,
+        69081,
+        7439
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 8407,
+      "prediction": "Alaknanda River",
+      "ids": [
+        64822,
+        50986,
+        7456,
+        29595,
+        57940
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 6546,
+      "prediction": "Russia",
+      "ids": [],
+      "calls": 0,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 631,
+      "prediction": "Carol Channing",
+      "ids": [
+        37562,
+        15792,
+        23140,
+        619,
+        56239
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    },
+    {
+      "id": 4723,
+      "prediction": "Kurt Busch",
+      "ids": [
+        7713,
+        79517,
+        4363,
+        68771,
+        11897
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 2154,
+      "prediction": "Hanna-Barbera",
+      "ids": [
+        2062,
+        31676,
+        17107,
+        24449,
+        59921
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 523,
+      "prediction": "1984",
+      "ids": [
+        10433,
+        81079,
+        37471,
+        15699,
+        79135
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.5,
+      "hit": false
+    },
+    {
+      "id": 8451,
+      "prediction": "1",
+      "ids": [
+        51022,
+        7490,
+        22364,
+        105288,
+        98620
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": true
+    },
+    {
+      "id": 2228,
+      "prediction": "Francis Bacon",
+      "ids": [
+        1417,
+        24513,
+        11480,
+        38274,
+        23857
+      ],
+      "calls": 1,
+      "em": 0,
+      "f1": 0.0,
+      "hit": false
+    },
+    {
+      "id": 4964,
+      "prediction": "October 28, 1948",
+      "ids": [
+        12104,
+        26783,
+        4566,
+        75769,
+        48231
+      ],
+      "calls": 1,
+      "em": 1,
+      "f1": 1.0,
+      "hit": true
+    }
+  ],
+  "losses": [
+    1.218767523765564,
+    1.1532148122787476,
+    1.131169319152832,
+    1.1095155477523804,
+    1.0944921970367432,
+    1.0873268842697144,
+    1.0808113813400269,
+    1.0726113319396973,
+    1.06472647190094,
+    1.0579278469085693,
+    1.0508666038513184,
+    1.0428236722946167,
+    1.034756064414978,
+    1.0277425050735474,
+    1.0216368436813354,
+    1.0156798362731934,
+    1.0096884965896606,
+    1.0039736032485962,
+    0.9985731244087219,
+    0.9931918978691101,
+    0.9877244830131531,
+    0.9824066758155823,
+    0.9774072766304016,
+    0.9725437164306641,
+    0.9675783514976501,
+    0.9625846743583679,
+    0.957789421081543,
+    0.9532041549682617,
+    0.9486537575721741,
+    0.9440966248512268,
+    0.9396615028381348,
+    0.9353830218315125,
+    0.9311221241950989,
+    0.9267911911010742,
+    0.9224886894226074,
+    0.9183333516120911,
+    0.9142870306968689,
+    0.9102413058280945,
+    0.9061858057975769,
+    0.9021819233894348,
+    0.8982377052307129,
+    0.8943204283714294,
+    0.8904371857643127,
+    0.8866174817085266,
+    0.8828544616699219,
+    0.879115104675293,
+    0.8753884434700012,
+    0.8716902732849121,
+    0.8680321574211121,
+    0.8644114136695862,
+    0.860821008682251,
+    0.8572516441345215,
+    0.8537012934684753,
+    0.8501825332641602,
+    0.8467028737068176,
+    0.8432511687278748,
+    0.8398163318634033,
+    0.8364028930664062,
+    0.8330168724060059,
+    0.8296557068824768
+  ]
+}

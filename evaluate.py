@@ -34,6 +34,22 @@ def make_labels(system, rows):
     return torch.cat(features), labels
 
 
+def fit_classifier(x, y, exponent=0.75):
+    center, std = x.mean(0), x.std(0).clamp_min(1e-5)
+    features = (x - center) / std
+    classifier = torch.nn.Linear(x.shape[1], 3).cuda()
+    optimizer = torch.optim.AdamW(classifier.parameters(), lr=0.003)
+    weights = y.bincount(minlength=3).clamp_min(1).float().pow(-exponent)
+    losses = []
+    for _ in range(60):
+        optimizer.zero_grad(set_to_none=True)
+        loss = F.cross_entropy(classifier(features), y, weight=weights)
+        loss.backward()
+        optimizer.step()
+        losses.append(loss.item())
+    return (center, std, classifier.eval()), losses
+
+
 def train_router(system, rows):
     torch.cuda.reset_peak_memory_stats()
     torch.cuda.synchronize()
@@ -45,19 +61,7 @@ def train_router(system, rows):
     torch.cuda.synchronize()
     label_seconds = time.perf_counter() - start
     print("route labels", y.bincount().tolist(), "seconds", label_seconds, flush=True)
-    center, std = x.mean(0), x.std(0).clamp_min(1e-5)
-    features = (x - center) / std
-    classifier = torch.nn.Linear(x.shape[1], 3).cuda()
-    optimizer = torch.optim.AdamW(classifier.parameters(), lr=0.003)
-    # Temper inverse-frequency weighting to avoid over-routing to rare branches.
-    weights = y.bincount(minlength=3).clamp_min(1).float().pow(-0.75)
-    losses = []
-    for _ in range(60):
-        optimizer.zero_grad(set_to_none=True)
-        loss = F.cross_entropy(classifier(features), y, weight=weights)
-        loss.backward()
-        optimizer.step()
-        losses.append(loss.item())
+    (center, std, classifier), losses = fit_classifier(x, y)
     write_json(RESULTS / "train_router.json", {
         "label_seconds": label_seconds, "seconds": time.perf_counter() - start,
         "peak_MiB": torch.cuda.max_memory_allocated() / 2**20,

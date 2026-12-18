@@ -53,6 +53,7 @@ class System:
     def init_models(self, reader="t5", query="query"):
         self.lm = T5ForConditionalGeneration.from_pretrained(
             DATA / "t5" if reader == "t5" else CKPT / reader).cuda().eval()
+        check_flant5(self.lm)
         self.q = DPRQuestionEncoder.from_pretrained(
             DATA / "query" if query == "query" else CKPT / query).cuda().eval()
 
@@ -96,6 +97,13 @@ class System:
                                     ignore_index=0, reduction="none")
         log_prob = -token_nll.sum(-1).reshape_as(scores)
         return lsr_loss(scores, log_prob) if method == "lsr" else marginal_nll(scores, log_prob)
+
+
+def check_flant5(model):
+    assert model.shared.weight is model.encoder.embed_tokens.weight
+    assert model.shared.weight is model.decoder.embed_tokens.weight
+    assert model.shared.weight is not model.lm_head.weight
+    assert not model.config.scale_decoder_outputs
 
 
 def train(system, rows, method):
